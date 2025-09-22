@@ -1,0 +1,10 @@
+datasets
+torch
+torchvision
+torchaudio
+transformers
+peft
+evaluate
+ipykernel
+jupyterlab
+ipywidgets
